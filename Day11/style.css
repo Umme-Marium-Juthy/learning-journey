@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: Arial, sans-serif;
+}
+
+.footer{
+    background-color: white;
+    padding: 34px 0px 20px 0px;
+    color: white;
+    overflow: hidden;
+}
+.mid{
+    background-color: rgb(24, 24, 24);
+    width: 96%;
+    margin: 0 auto;
+    padding: 70px;
+    border-radius:10px ;
+}
+
+.col-01{
+    width: 25%;
+    float: left;
+    padding-right: 15px;
+    margin-bottom: 40px;
+}
+
+.footer p {
+    color: rgb(183, 181, 181);
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+ul li {
+    margin-bottom: 12px;
+}
+ ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+ul li a:hover {
+    text-decoration: underline;
+}
+.col-02{
+    width: 25%;
+    float: left;
+    padding-right: 15px;
+    margin-bottom: 40px; 
+}
+
+.col-03{
+    width: 25%;
+    float: left;
+    padding-right: 15px;
+    margin-bottom: 40px;
+}
+
+.col-04{
+    width: 25%;
+    float: left;
+    padding-right: 15px;
+    margin-bottom: 40px;
+}
+
+.social-apps{
+    padding-top: 20px;
+    margin-bottom: 50px;
+    clear: both;
+}
+
+.social-icons {
+    float: left;
+}
+.mobile-apps{
+    float: right;
+}
+
+.social-icons span, .mobile-apps span {
+    font-size: 14px;
+    margin-right: 15px;
+}
+
+.social-icons a, .mobile-apps a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    font-size: 21px;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    display: inline-block;
+    width:36px;  
+    height: 36px;
+    line-height: 25px; 
+    text-align: center;
+    padding-top: 6px;
+}
+
+.social-icons a:hover, .mobile-apps a:hover{
+    background-color: rgba(255, 255, 255, 0.2); 
+    color: white;
+}
+
+.social-icons a i, .mobile-apps a i {
+    margin: 0;
+    padding: 0;
+    vertical-align: middle; 
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin: 25px 0px;
+    clear: both;
+}
+
+.bottom {
+    overflow: hidden;
+    padding-top: 10px;
+}
+
+.bottom p{
+    float: left;
+    font-size: 14px;
+    font-weight: normal;
+    margin-right: 40px;
+}
+.bottom-links{
+    float: left;
+}
+
+.bottom-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 10px ;
+}
+
+.bottom-links a svg {
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.bottom-links a:hover svg {
+    transform: scale(1.1); 
+}

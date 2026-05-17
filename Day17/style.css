@@ -1,0 +1,35 @@
+/* ফুটার ১০০% উইডথ নিশ্চিত করা */
+#myFooter {
+    background-color: #070745 !important; /* Navy Blue */
+    display: block;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    margin-top: 100px !important; 
+    padding-bottom: 0 !important;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+#myFooter {
+    margin-top: auto !important; 
+    padding-top: 50px; 
+}
+
+#myFooter a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#myFooter a:hover {
+    color: #ffffff !important;
+}

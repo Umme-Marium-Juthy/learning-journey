@@ -1,0 +1,202 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Section */
+.container {
+    background: #fff;
+    padding: 60px 0;
+}
+
+.headline {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.headline h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.headline p {
+    color: #555;
+}
+
+/* Layout */
+.mid {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Card */
+.card {
+    background: #f7f7f7;
+    width: 350px;
+    padding: 40px 20px;
+    border-radius: 10px;
+    border: 1px solid #dedede;
+    text-align: center;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.card:hover,
+.card.active {
+    border-color: #f57200;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+/* Premium Badge */
+.card.active::before {
+    content: "Premium";
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #f57200;
+    color: #fff;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 0 8px 0 8px;
+}
+
+/* Image Circle */
+.image_circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #d7d7d7;
+    margin: 0 auto 25px;
+    position: relative;
+}
+
+.image_circle::after {
+    content: "";
+    position: absolute;
+    background-position: 50%;
+    background-repeat: no-repeat;
+    display: block;
+    height: 105px;
+    top: 85px;
+    left: 50%;
+    width: 100%;
+    transform: translate(-50%, -50%);
+    background-size: contain;
+}
+
+.card:hover .image_circle {
+    background: #f57200;
+}
+
+/* Images */
+.web-hosting .image_circle::after {
+    background-image: url("https://www.whois.com/images/ssmg/hp_product_hosting.png");
+}
+
+.email-hosting .image_circle::after {
+    background-image: url("https://www.whois.com/images/ssmg/hp_product_email.png");
+}
+
+.google-workspace .image_circle::after {
+    background-image: url("https://www.whois.com/images/ssmg/hp_product_gws.png");
+}
+
+/* Content */
+.content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    margin-top: 10px;
+}
+.content:hover h3{
+    color: #f57200;
+}
+
+/* Price */
+.price-box {
+    margin: 10px 0 25px;
+}
+
+.starting {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 2px;
+    display: block;
+}
+
+.price {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    line-height: 1;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 700;
+    position: relative;
+    top: -10px;
+}
+
+.amount {
+    font-size: 48px;
+    font-weight: 800;
+    color: #222;
+}
+
+.duration {
+    font-size: 18px;
+    font-weight: 700;
+    color: #444;
+    margin-left: 3px;
+}
+
+/* Text */
+.content p {
+    font-size: 16px;
+    color: #666;
+    margin: 10px 0;
+}
+
+/* Divider */
+.gap {
+    width: 50%;
+    height: 0.2px;
+    margin: 10px auto;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 10px 26px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover button {
+    background: #f57200;
+    border-color: #f57200;
+    color: #fff;
+}
+
+/* Hover price color */
+.card:hover .amount {
+    color: #f57200;
+}
+
+.card:hover .currency,
+.card:hover .duration,
+.card:hover .starting {
+    color: #f57200;
+}

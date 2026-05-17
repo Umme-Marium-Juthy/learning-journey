@@ -1,0 +1,39 @@
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            color: #404145; 
+        }
+    
+        .feature-icon { 
+            width: 48px; 
+            height: 48px; 
+            margin-bottom: 20px; 
+        }
+        .feature-text { 
+            font-size: 1.1rem; 
+            line-height: 1.4; 
+            font-weight: 500; 
+            color: #62646a; 
+        }
+        .header-title {
+            font-size: 2.5rem; 
+            font-weight: 400; 
+            color: #404145; 
+        }
+        .join-btn { 
+            background-color: #222325; 
+            color: white; 
+            border-radius: 8px; 
+            padding: 10px 24px; 
+            font-weight: 600; 
+            text-decoration: none; 
+        }
+        .join-btn:hover {
+            background-color: #404145; 
+            color: white; 
+        }
+        hr { 
+            border-top: 1px solid #e4e5e7; 
+            opacity: 1; 
+            margin-top: 2rem;
+            margin-bottom: 3rem; 
+        }
